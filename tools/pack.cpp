@@ -25,7 +25,7 @@ int wmain(int argc, wchar_t** argv) {
 
     std::vector<fs::path> files;
     for (auto& e : fs::recursive_directory_iterator(root)) {
-        if (e.is_regular_file()) files.push_back(e.path());
+        if (e.is_regular_file() && e.path().filename() != L"gdhe.log") files.push_back(e.path());
     }
 
     std::vector<uint8_t> raw;
@@ -59,7 +59,7 @@ int wmain(int argc, wchar_t** argv) {
     }
 
     COMPRESSOR_HANDLE comp = nullptr;
-    if (!CreateCompressor(COMPRESS_ALGORITHM_LZMS, nullptr, &comp)) {
+    if (!CreateCompressor(COMPRESS_ALGORITHM_XPRESS_HUFF, nullptr, &comp)) {
         fwprintf(stderr, L"CreateCompressor failed: %lu\n", GetLastError());
         return 1;
     }
