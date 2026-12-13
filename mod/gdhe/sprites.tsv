@@ -1,0 +1,114 @@
+# frame (without _001.png)  x y w h (pixels in the -uhd sheet)  erase (T clear / L blend row ends / N keep)  style  text
+GJ_challengeBtn 22 274 336 66 L white משימות
+GJ_createBtn 22 274 336 66 L white יצירה
+GJ_dailyBtn 22 274 336 66 L white יומי
+GJ_eventBtn 22 274 336 66 L white אירוע
+GJ_featuredBtn 22 274 336 66 L white מומלצים
+GJ_gauntletsBtn 22 278 336 62 L white מסעות
+GJ_highscoreBtn 22 274 336 66 L white שיאים
+GJ_listsBtn 22 274 336 66 L white רשימות
+GJ_mapBtn 22 274 336 66 L white המפה
+GJ_mapPacksBtn 22 278 336 62 L white חבילות
+GJ_pathsBtn 22 274 336 66 L white נתיבים
+GJ_savedBtn 22 274 336 66 L white שמורים
+GJ_searchBtn 22 274 336 66 L white חיפוש
+GJ_versusBtn 22 274 336 66 L white קרב
+GJ_weeklyBtn 22 274 336 66 L white שבועי
+GJ_dailyRewardBtn 2 98 180 66 T gold יומי
+GJ_freeChestBtn 2 96 172 66 T gold חינם
+GJ_freeStuffBtn 28 34 138 100 L white מתנות\nחינם!
+GJ_rewardBtn 8 112 196 62 N white קח!
+difficulty_00_btn 0 134 120 37 T white אין
+difficulty_01_btn 0 134 120 37 T white קל
+difficulty_02_btn 0 134 172 37 T white רגיל
+difficulty_03_btn 0 134 120 34 T white קשה
+difficulty_04_btn 0 134 170 34 T white קשה מאוד
+difficulty_05_btn 0 134 152 37 T white מטורף
+difficulty_06_btn 0 138 144 40 T white דמון
+difficulty_07_btn 0 132 144 38 T white דמון
+difficulty_08_btn 0 132 144 38 T white דמון
+difficulty_09_btn 0 138 148 40 T white דמון
+difficulty_10_btn 0 142 160 40 T white דמון
+difficulty_06_btn2 0 136 144 78 T white דמון\nקשה
+difficulty_07_btn2 0 130 142 78 T white דמון\nקל
+difficulty_08_btn2 0 130 162 78 T white דמון\nבינוני
+difficulty_09_btn2 0 136 152 78 T white דמון\nמטורף
+difficulty_10_btn2 0 142 194 78 T white דמון\nקיצוני
+difficulty_auto_btn 0 134 120 37 T white אוטומטי
+GJ_newBtn 30 70 150 70 L white חדש
+GJ_changeSongBtn 18 48 112 50 L white חדש
+GJ_copyBtn 22 64 136 54 L white העתק
+GJ_copyBtn2 13 42 103 40 L white העתק
+GJ_pasteBtn 22 64 136 54 L white הדבק
+GJ_pasteBtn2 13 42 103 40 L white הדבק
+GJ_helpBtn 16 48 116 48 L white עזרה
+GJ_helpBtn2 20 64 140 52 L white עזרה
+GJ_selectSongBtn 18 48 112 52 L white בחר
+GJ_selectSongOnBtn 24 34 100 76 L white בחור
+communityCreditsBtn 14 50 136 44 L white קרדיטים
+GJ_trailerBtn 20 92 166 46 L gold טריילר
+GJ_savedSongsBtn 34 146 168 56 L white שמורים
+GJ_musicLibraryBtn 30 62 172 104 L white ספריית\nמוזיקה
+levelLeaderboard_friendsBtn 12 72 108 32 N white חברים
+levelLeaderboard_globalBtn 14 54 104 42 N white טופ
+levelLeaderboard_globalWeeklyBtn 12 60 110 38 N white שבוע
+levelLeaderboard_localBtn 16 74 100 32 N white מקומי
+GJ_copyStateBtn 12 28 104 68 L white העתק\nערכים
+GJ_deSelBtn 22 44 138 84 L white בטל\nבחירה
+GJ_deSelBtn2 12 32 104 58 L white בטל\nבחירה
+GJ_duplicateObjectBtn 26 40 130 98 L white העתק\n+הדבק
+GJ_duplicateObjectBtn2 12 22 104 82 L white העתק\n+הדבק
+GJ_editObjBtn3 12 30 104 64 L white ערוך\nעצם
+GJ_editObjBtn4 12 30 104 64 L white ערוך\nמיוחד
+GJ_goToLayerBtn 12 30 104 64 L white לך\nלשכבה
+GJ_groupIDBtn 22 42 138 90 L white ערוך\nקבוצה
+GJ_groupIDBtn2 12 30 104 64 L white ערוך\nקבוצה
+GJ_pasteColorBtn 12 30 104 66 L white הדבק\nצבע
+GJ_pasteStateBtn 12 30 104 66 L white הדבק\nמצב
+GJ_editModeBtn 22 62 136 48 N white עריכה
+GJ_createLinesBtn 34 80 168 72 L white צור קווים
+GJ_followTxt 72 0 132 64 T hand עקבו
+GJ_myLevelsTxt 0 0 133 44 T hand שלבים
+GJ_myListsTxt 0 0 118 56 T hand רשימות
+GJ_nameTxt 0 0 352 60 T hand מה השם שלך?
+GJ_optionsTxt 0 8 150 60 T hand אפשרויות
+GJ_practiceTxt 0 0 278 60 T hand מצב אימון
+GJ_stuffTxt 0 0 190 56 T hand הדברים שלי
+GJ_unlockTxt 0 10 78 60 T hand למידע
+GJ_unlockTxt 156 10 267 60 T hand לחצו על
+GJ_viewProfileTxt 74 0 258 56 T hand הצג פרופיל
+GJ_yourProfileTxt 62 22 140 114 T hand הפרופיל\nשלך
+gj_globalRankTxt 0 0 170 36 T hand דירוג עולמי
+GJ_levelComplete 0 0 1502 172 T pgreen השלב הושלם!
+GJ_practiceComplete 0 0 1498 144 T pcyan האימון הושלם!
+GJ_newBest 0 0 1143 191 T pgold שיא חדש!
+creators_tab_off 24 34 322 66 L white יוצרים
+creators_tab_on 24 34 322 62 L white יוצרים
+friends_tab_off 24 30 322 62 L white חברים
+friends_tab_on 24 30 322 62 L white חברים
+global_tab_off 24 32 322 64 L white עולמי
+global_tab_on 24 32 322 64 L white עולמי
+top_tab_off 24 32 322 64 L white טופ 100
+top_tab_on 24 32 322 64 L white טופ 100
+dailyLevelLabel 0 0 911 146 T pgold השלב היומי
+eventLevelLabel 0 0 986 132 T pgold שלב האירוע
+weeklyLevelLabel 0 0 1140 136 T pgold הדמון השבועי
+featuredLabel 0 0 773 148 T pgold מומלצים
+theSafeLabel 0 10 325 160 T pgold השלבים
+theSafeLabel 500 10 422 172 T pgold כספת
+topListsLabel 0 0 320 152 T pgold מובילות
+topListsLabel 470 0 416 152 T pgold רשימות
+rewardsLabel 0 0 740 146 T pgold פרסים
+label_of 0 0 146 92 T pgold -
+label_paths 0 0 398 128 T pgold נתיבים
+label_power 0 0 452 128 T pgold כוח
+label_shards 0 0 490 128 T pgold רסיסים
+getOrbsLabel 0 0 222 64 T hand מתנות חינם!
+theLostGauntletsLabel 0 0 1252 130 T pgold המסעות האבודים
+treasureRoomLabel 0 0 1230 124 T pgold חדר האוצרות
+theTowerLabel 0 0 356 166 T pblue המגדל
+bonusShardLabel 0 0 508 60 T pgold פרסי בונוס
+GJ_chrSel 0 100 334 56 T hand בחירת דמות
+GJ_lvlEdit 0 98 232 56 T hand עורך שלבים
+GJ_moreGamesBtn 30 24 266 100 C pgold עוד
+GJ_moreGamesBtn 0 126 326 96 N pgold משחקים
