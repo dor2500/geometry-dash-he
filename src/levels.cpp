@@ -106,9 +106,9 @@ wstring picked() { std::lock_guard<std::mutex> l(g_mx); return g_pick; }
 
 // ---- hand the level to the game
 static string levelName(const ExtraLevel& e) {
-    wstring t = e.bonus ? e.title : L"שבוע " + std::to_wstring(e.week) + L" " + e.title, r;
+    wstring t = e.title, r;
     for (wchar_t c : t) if ((c >= 0x5D0 && c <= 0x5EA) || c == L' ' || c == L'-' || (c < 128 && iswalnum(c))) r += c;
-    if (r.size() > 20) r.resize(20); while (!r.empty() && r.back() == L' ') r.pop_back(); return toBytes(r);
+    if (r.size() > (e.bonus ? 20u : 12u)) r.resize(e.bonus ? 20 : 12); while (!r.empty() && r.back() == L' ') r.pop_back(); if (!e.bonus) r += L" שבוע " + std::to_wstring(e.week); return toBytes(r);
 }
 static void* makeLevel(const string& name, const string& data, int song, float sec, int objects) {
     alignas(16) static char dict[1024]; memset(dict, 0, sizeof dict);

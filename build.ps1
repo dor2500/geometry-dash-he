@@ -7,7 +7,7 @@ $obj = Join-Path $root 'build'; New-Item -ItemType Directory -Force $obj | Out-N
 $def = if ($Dev) { '/DGDHE_DEV' } else { '' }
 $mh = Get-ChildItem "$root\third_party\minhook\src" -Recurse -Include hook.c, buffer.c, trampoline.c, hde32.c | ForEach-Object { '"' + $_.FullName + '"' }
 $src = Get-ChildItem "$root\src\*.cpp" | ForEach-Object { '"' + $_.FullName + '"' }
-$cmd = "@call `"$vs\VC\Auxiliary\Build\vcvars32.bat`" >nul`r`n@cd /d `"$obj`"`r`n@cl /nologo /utf-8 /std:c++17 /O2 /MT /EHsc /W2 $def /LD $src $mh /Fe:XINPUT9_1_0.dll /link /DEF:`"$root\src\xinput.def`" user32.lib runtimeobject.lib oleaut32.lib`r`n"
+$cmd = "@call `"$vs\VC\Auxiliary\Build\vcvars32.bat`" >nul`r`n@cd /d `"$obj`"`r`n@cl /nologo /utf-8 /std:c++17 /O2 /MT /EHsc /W2 $def /LD $src $mh /Fe:XINPUT9_1_0.dll /link /DEF:`"$root\src\xinput.def`" user32.lib runtimeobject.lib oleaut32.lib ole32.lib`r`n"
 Set-Content "$obj\b.cmd" $cmd -Encoding ascii
 & cmd /c "$obj\b.cmd"; if ($LASTEXITCODE) { throw 'compile failed' }
 $dist = Join-Path $root 'dist'; if (Test-Path $dist) { Remove-Item -Recurse -Force $dist }
