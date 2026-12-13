@@ -1,0 +1,4 @@
+#include <windows.h>
+
+1 RT_MANIFEST "setup.manifest"
+101 RCDATA "payload.bin"
